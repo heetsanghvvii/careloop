@@ -15,13 +15,13 @@ export const WhoItsFor = ({ onOpenEarlyAccess }) => {
     {
       id: 'fitness-creators',
       title: 'Fitness & Transformation Creators',
-      tagline: 'Run paid 4 to 8-week challenges with automated accountability and public proof of results.',
+      tagline: 'Run paid 4 to 8-week challenges with a daily checklist for every participant.',
       icon: IconDumbbell,
       focus: 'High Volume & Community Engagement',
       workflow: [
         'Deploy pre-configured 30-day or 6-week challenge curriculums in seconds.',
         'Turn broadcast announcements into individual daily checklist items.',
-        'Track verified participant completion rates and streaks for social proof.',
+        'See self-reported completion rates and streaks for the whole group.',
         'Spot participants who drop off early and intervene before challenge ends.'
       ],
       sampleProgram: '6-Week Strength & Functional Mobility'
@@ -50,7 +50,7 @@ export const WhoItsFor = ({ onOpenEarlyAccess }) => {
         'Replace calorie-counting fatigue with actionable daily habit anchors.',
         'Prescribe mindful eating targets, vegetable diversity goals, and fluid markers.',
         'Receive client check-in reflection notes directly in a clean timeline.',
-        'Monitor whether clients are adhering to elimination or anti-inflammatory protocols.'
+        'See whether clients are keeping up with the plan you set.'
       ],
       sampleProgram: 'Mediterranean-Style Illustrative Meal Plan (Demo)'
     },
@@ -59,11 +59,11 @@ export const WhoItsFor = ({ onOpenEarlyAccess }) => {
       title: 'Wellness & Rehabilitation Professionals',
       tagline: 'Manage structured routines, recovery exercises, and progress check-ins within your professional scope.',
       icon: IconHeart,
-      focus: 'Pain-Free Recovery Compliance',
+      focus: 'Follow-Through Between Sessions',
       workflow: [
         'Assign practitioner-designed spinal stabilization and joint decompression routines.',
         'Document client-reported discomfort scales and reflection notes.',
-        'Receive immediate alerts when an at-risk client skips 3 consecutive days.',
+        'See a follow-up flag when a client has been inactive for 3+ days.',
         'Ensure clients follow through with corrective exercises between appointments.'
       ],
       sampleProgram: 'Illustrative Low-Back & Core Plan (Demo)'
@@ -79,7 +79,7 @@ export const WhoItsFor = ({ onOpenEarlyAccess }) => {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-16">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
             Versatile Use Cases
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">

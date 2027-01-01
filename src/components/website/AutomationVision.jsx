@@ -13,13 +13,13 @@ export const AutomationVision = ({ onExploreDemo }) => {
     {
       title: 'Scheduled Reminders & Smart Timing',
       desc: 'Deliver morning action prompts and evening wind-down nudges timed to your participants\' local timezones.',
-      badge: 'Interactive Simulation in MVP',
+      badge: 'Simulated today',
       icon: IconBell
     },
     {
       title: 'Two-Way WhatsApp Follow-Ups',
       desc: 'Send daily checklists and receive "Done" or "Need help" replies directly within WhatsApp. (Current status: simulated demo - live Meta integration not connected).',
-      badge: 'Simulated Demo (Port 4000)',
+      badge: 'Simulated today',
       icon: IconMessageSquare
     },
     {
@@ -29,8 +29,8 @@ export const AutomationVision = ({ onExploreDemo }) => {
       icon: IconSparkles
     },
     {
-      title: 'AI Assistance on Professional Protocols',
-      desc: 'Synthesize participant check-in notes into weekly adherence digests, strictly grounded in your own coaching curriculum.',
+      title: 'AI Follow-Up Drafts',
+      desc: 'Draft a follow-up message from the client\'s own notes. The practitioner edits it and sends it. Never medical advice.',
       badge: 'Future Roadmap',
       icon: IconSparkles
     },
@@ -54,14 +54,14 @@ export const AutomationVision = ({ onExploreDemo }) => {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-16">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
             Product Roadmap & Evolution
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">
             Start with structure. Add automation when you're ready.
           </h2>
           <p className="text-sm sm:text-base text-[#5C6E63] leading-relaxed">
-            The foundation of great coaching is clarity. We start by giving you a bulletproof workspace for programs and progress, then introduce automated messaging as your practice grows.
+            The foundation of great coaching is clarity. We start by giving you one clear workspace for programs and progress, then introduce automated messaging as your practice grows.
           </p>
         </div>
 
@@ -103,7 +103,7 @@ export const AutomationVision = ({ onExploreDemo }) => {
               Try the Reminder Simulator in our Demo
             </span>
             <span>
-              Experience how scheduled reminder copies and participant replies function right now in our live sandbox.
+              Experience how scheduled reminder copies and participant replies function right now in the demo.
             </span>
           </div>
 

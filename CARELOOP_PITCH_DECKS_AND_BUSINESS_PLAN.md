@@ -1,10 +1,8 @@
 # CARELOOP: MASTER STRATEGIC BUSINESS PLAN & 3 COMPREHENSIVE PITCH DECKS
 ## Building the Adherence & Clinical Habit Infrastructure for India's $250M+ Chronic Care Ecosystem
 
-> **Document Status**: Production Release (v1.0)  
-> **Prepared by**: Office of the Chief Strategy Officer & Lead Financial Modeler  
-> **Entity**: Careloop Health Technologies Private Limited  
-> **Target Audience**: Board of Directors, Venture Capital Partners, Clinical Advisory Board, Executive Talent  
+> **Superseded early draft.** Use [docs/PRD.md](docs/PRD.md) instead. Market sizes, drop-off rates, renewal rates and unit economics below are unsourced and should not be quoted. Careloop has no customers, no revenue and no live WhatsApp connection, and no pilot has run.
+>
 > **Clinical & Medical Outcome Notice**: Completion tracking shows self-reported behavior, not proven health outcomes. Careloop supports the professional's plan; it does not provide medical advice.  
 > **Financial & Market Notice**: All TAM/SAM/SOM figures, practitioner volumes, unit economics, and revenue models represent illustrative assumptions - not validated by historical audited data. All pricing tiers represent pilot pricing hypotheses - under validation. WhatsApp bot operates as a simulated demo - live Meta integration not connected.  
 

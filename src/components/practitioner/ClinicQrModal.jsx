@@ -6,7 +6,7 @@ export const ClinicQrModal = ({ isOpen, onClose, workspace }) => {
   const [copied, setCopied] = useState(false);
   const clinicName = workspace?.name || 'PeakForm Wellness Clinic';
   const doctorName = workspace?.practitionerName || 'Dr. Arjun Patel';
-  const portalUrl = typeof window !== 'undefined' ? `${window.location.origin}/` : 'https://careloop.health/';
+  const portalUrl = typeof window !== 'undefined' ? `${window.location.origin}${window.location.pathname}` : 'https://careloop.health/';
 
   const handleCopy = () => {
     navigator.clipboard.writeText(portalUrl);
@@ -51,7 +51,7 @@ export const ClinicQrModal = ({ isOpen, onClose, workspace }) => {
             {/* Clean SVG QR Code */}
             <div className="w-44 h-44 bg-white p-3 rounded-2xl border border-gray-200 mx-auto flex items-center justify-center shadow-xs">
               <svg viewBox="0 0 100 100" className="w-full h-full text-[#18231C]">
-                {/* Simulated high-quality QR matrix */}
+                {/* Placeholder artwork, not a real QR code */}
                 <rect x="0" y="0" width="30" height="30" fill="currentColor" rx="4" />
                 <rect x="5" y="5" width="20" height="20" fill="white" rx="2" />
                 <rect x="10" y="10" width="10" height="10" fill="currentColor" rx="1" />
@@ -74,7 +74,7 @@ export const ClinicQrModal = ({ isOpen, onClose, workspace }) => {
               </svg>
             </div>
             <span className="text-[10px] text-gray-500 font-mono mt-2 block">
-              Scan with phone camera
+              Sample artwork. This code does not scan yet.
             </span>
           </div>
 
@@ -83,7 +83,7 @@ export const ClinicQrModal = ({ isOpen, onClose, workspace }) => {
               Start Your Daily Health & Habit Protocol
             </span>
             <p className="text-[11px] text-gray-500">
-              No app store download required. Opens your personalized daily checklist in seconds.
+              No app to download. Opens your daily checklist in the browser.
             </p>
           </div>
         </div>

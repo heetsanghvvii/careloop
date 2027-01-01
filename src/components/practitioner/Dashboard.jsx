@@ -198,7 +198,7 @@ export const Dashboard = ({
           </div>
           <div className="mt-3 text-[11px] text-[#9E3E1B]/90 font-medium">
             {participantsNeedingFollowup.length > 0
-              ? 'Adherence <60% or inactive >3 days'
+              ? 'Adherence <60% or inactive 3+ days'
               : 'All participants active & on track'}
           </div>
         </div>

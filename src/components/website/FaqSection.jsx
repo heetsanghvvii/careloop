@@ -19,23 +19,23 @@ export const FaqSection = () => {
     },
     {
       q: 'Do participants need to install an app?',
-      a: 'No. Careloop provides a responsive, web-based participant portal that works seamlessly in any browser on iPhone, Android, tablet, or desktop. Participants simply click their invite link or sign in with their Google account to access their daily checklist without app store friction.'
+      a: 'No. The client view is a web page that works on a phone or desktop browser. In this demo you open it with one click. Real invite links and sign-in are not connected yet.'
     },
     {
       q: 'Does Careloop currently send WhatsApp reminders?',
-      a: 'Not in this initial MVP release. Real-world WhatsApp delivery requires third-party API infrastructure (WhatsApp Cloud API) and background cron queues. In the current release, Careloop provides an interactive High-Fidelity Reminder Simulator so you can preview reminder copy and test incoming simulated replies ("Done", "Skipped", "Need help"). Automated two-way WhatsApp integration is scheduled for our v2 release.'
+      a: 'No. The demo has a reminder simulator, so you can preview a message and test replies such as "Done", "Skipped" or "Need help". No real message is sent. Live WhatsApp is planned.'
     },
     {
       q: 'Can participants track their progress?',
-      a: 'Yes. Participants have a dedicated personal portal where they can view their assigned program duration, current day progress, verified completion score, active consecutive streaks, and past check-in logs. They can also submit reflection notes alongside their daily completions.'
+      a: 'Yes. Participants have a dedicated personal portal where they can view their assigned program duration, current day progress, completion score, active consecutive streaks, and past check-in logs. They can also submit reflection notes alongside their daily completions.'
     },
     {
       q: 'How does pricing work?',
-      a: 'Careloop proposes a predictable tier ladder based strictly on active participant capacity: Starter (₹499/mo for up to 25 participants), Growth (₹1,499/mo for up to 100 participants), and Scale (₹2,999/mo for up to 300 participants). There are no per-seat staff penalties. As an early validation prototype, registration is free and payment processing is not yet connected.'
+      a: 'The plan is to charge by active clients: Starter at ₹499 a month for up to 25, Growth at ₹1,499 for up to 100, and Scale at ₹2,999 for up to 300. These prices are assumptions, still to be tested. No payment system is connected.'
     },
     {
       q: 'Is the product available yet?',
-      a: 'Careloop is currently in early-access validation. A fully functional interactive MVP is accessible today through our online sandbox demo, allowing you to explore the practitioner dashboard, participant portal, and program templates immediately. We are onboarding private cohorts of early practitioners who request early access.'
+      a: 'Not yet. This is a working prototype with sample data. You can try the practitioner dashboard, the client view and the templates in the demo.'
     }
   ];
 
@@ -49,7 +49,7 @@ export const FaqSection = () => {
         
         {/* Section Header */}
         <div className="text-center space-y-3 mb-16">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
             Frequently Asked Questions
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">

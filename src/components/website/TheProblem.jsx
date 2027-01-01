@@ -26,7 +26,7 @@ export const TheProblem = () => {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-14">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#9E3E1B] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#9E3E1B] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
             The Shared Coaching Reality
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">

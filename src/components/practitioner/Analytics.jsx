@@ -11,6 +11,7 @@ import {
   IconShield
 } from '../Icons.jsx';
 import { getIsoDateOffset } from '../../data/initialDemoData.js';
+import { getFollowUpReasons } from '../../data/followUpRule.js';
 
 export const Analytics = ({ workspace, participants, programs, completions }) => {
   const activeParticipants = participants.filter(p => !p.archived);
@@ -86,7 +87,7 @@ export const Analytics = ({ workspace, participants, programs, completions }) =>
             Progress Analytics & Reports
           </h2>
           <p className="text-xs text-gray-500 mt-0.5">
-            Objective adherence tracking and completion velocity calculated from raw check-in records.
+            Completion rates calculated from what clients logged themselves.
           </p>
         </div>
 
@@ -127,7 +128,7 @@ export const Analytics = ({ workspace, participants, programs, completions }) =>
             <span className="text-xs text-gray-400">actions</span>
           </div>
           <p className="mt-2 text-[11px] text-emerald-600 font-medium">
-            Verified check-in executions
+            Self-reported by clients
           </p>
         </div>
 
@@ -142,22 +143,22 @@ export const Analytics = ({ workspace, participants, programs, completions }) =>
             <span className="text-xs text-gray-400">logged skips</span>
           </div>
           <p className="mt-2 text-[11px] text-amber-700 font-medium">
-            Transparently documented by participant
+            Logged as skipped by the client
           </p>
         </div>
 
         <div className="bg-white p-5 rounded-2xl border border-[#E8EAE7] shadow-xs">
           <span className="text-xs font-bold uppercase tracking-wider text-gray-400">
-            Enrolled Active Cohort
+            Active clients
           </span>
           <div className="mt-3 flex items-baseline gap-2">
             <span className="text-3xl font-extrabold text-[#2D6A4F]">
-              {activeParticipants.length}
+              {participants.filter(p => p.enrollmentStatus === 'active' && !p.archived).length}
             </span>
-            <span className="text-xs text-gray-400">participants</span>
+            <span className="text-xs text-gray-400">clients</span>
           </div>
           <p className="mt-2 text-[11px] text-gray-500">
-            Across {programs.filter(p => !p.archived).length} assigned programs
+            Across {programs.filter(p => !p.archived).length} programs
           </p>
         </div>
 
@@ -171,7 +172,7 @@ export const Analytics = ({ workspace, participants, programs, completions }) =>
               7-Day Daily Completion Trend
             </h3>
             <p className="text-xs text-gray-500">
-              Daily adherence velocity across all enrolled cohort participants.
+              Share of recorded tasks completed each day, across all clients.
             </p>
           </div>
           <div className="flex items-center gap-4 text-xs">
@@ -183,7 +184,7 @@ export const Analytics = ({ workspace, participants, programs, completions }) =>
         </div>
 
         {/* Dynamic CSS Bar Graph */}
-        <div className="grid grid-cols-7 gap-2 sm:gap-4 items-end h-44 pt-6 pb-2 border-b border-[#F0F2EF]">
+        <div className="grid grid-cols-7 gap-2 sm:gap-4 items-end pt-6 pb-2 border-b border-[#F0F2EF]">
           {dailyTrend.map((day) => {
             const heightPercent = day.total > 0 ? Math.max(12, day.rate) : 6;
 
@@ -215,7 +216,7 @@ export const Analytics = ({ workspace, participants, programs, completions }) =>
 
         <div className="mt-3 flex justify-between items-center text-xs text-gray-500">
           <span>* Minimum 1 recorded check-in required to calculate daily adherence.</span>
-          <span className="font-medium text-gray-700">7-Day Cohort Baseline</span>
+          <span className="font-medium text-gray-700">Last 7 days</span>
         </div>
       </div>
 
@@ -225,12 +226,12 @@ export const Analytics = ({ workspace, participants, programs, completions }) =>
           Participant Adherence Distribution
         </h3>
         <p className="text-xs text-gray-500 mb-5">
-          Ranked by verified completion percentage to quickly spotlight participants who thrive vs those needing assistance.
+          Ranked by self-reported completion, so you can see who may need a follow-up.
         </p>
 
         <div className="space-y-3">
           {rankedParticipants.map((p) => {
-            const isAtRisk = p.enrollmentStatus !== 'completed' && (p.currentDay || 1) > 1 && p.completionRate < 60;
+            const isAtRisk = getFollowUpReasons(p).length > 0;
 
             return (
               <div 

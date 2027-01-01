@@ -11,6 +11,8 @@ import {
   IconAlertCircle
 } from '../Icons.jsx';
 
+import { getFollowUpReasons } from '../../data/followUpRule.js';
+
 export const ParticipantDetailModal = ({ 
   isOpen, 
   onClose, 
@@ -43,7 +45,9 @@ export const ParticipantDetailModal = ({
 
   const totalLogs = participantCompletions.length;
   const completedLogs = participantCompletions.filter(c => c.status === 'completed').length;
-  const calculatedRate = totalLogs > 0 ? Math.round((completedLogs / totalLogs) * 100) : participant.completionRate || 0;
+  // Same number the follow-up rule uses, so the flag and the profile always agree.
+  const adherenceRate = participant.completionRate || 0;
+  const followUpReasons = getFollowUpReasons(participant);
 
   const handleSaveProfile = async (e) => {
     e.preventDefault();
@@ -86,9 +90,9 @@ export const ParticipantDetailModal = ({
           <div>
             <span className="text-[10px] uppercase font-bold text-gray-400">Adherence Rate</span>
             <div className="text-xl font-extrabold text-[#18231C] mt-0.5">
-              {calculatedRate}%
+              {adherenceRate}%
             </div>
-            <span className="text-[10px] text-gray-500">{completedLogs} of {totalLogs} logged</span>
+            <span className="text-[10px] text-gray-500">{totalLogs > 0 ? `${completedLogs} of ${totalLogs} recent tasks done` : 'No recent tasks logged'}</span>
           </div>
 
           <div>
@@ -122,6 +126,19 @@ export const ParticipantDetailModal = ({
             <span className="text-[10px] text-gray-400 block mt-1">Last: {participant.lastActivityDate || 'None'}</span>
           </div>
         </div>
+
+        {/* Why this client is flagged */}
+        {followUpReasons.length > 0 && (
+          <div className="p-4 rounded-xl border border-amber-200 bg-amber-50 text-xs text-amber-900">
+            <h4 className="font-bold text-sm">Why this client is flagged</h4>
+            <ul className="mt-1.5 list-disc pl-5 space-y-0.5">
+              {followUpReasons.map(reason => <li key={reason}>{reason}</li>)}
+            </ul>
+            <p className="mt-2 text-amber-800">
+              This is a fixed rule (below 60% adherence, or 3+ days without a check-in). It is a prompt to check in, not a health assessment.
+            </p>
+          </div>
+        )}
 
         {/* Assigned Program Panel */}
         <div className="p-4 rounded-xl border border-[#E8EAE7] bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -271,7 +288,7 @@ export const ParticipantDetailModal = ({
           <div className="max-h-60 overflow-y-auto space-y-2 pr-1">
             {participantCompletions.length === 0 ? (
               <div className="text-center py-6 text-gray-400 text-xs bg-[#FAFAF8] rounded-xl border border-dashed border-[#E8EAE7]">
-                No task completions recorded yet for this participant.
+                No recent check-ins for this client.
               </div>
             ) : (
               participantCompletions.map((comp) => {

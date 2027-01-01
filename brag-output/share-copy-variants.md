@@ -1,3 +1,5 @@
+> **Draft copy, not accurate as written.** Live WhatsApp, meal photo logging and AI are not built. WhatsApp is simulated in the demo. Do not post this as is.
+
 # CareLoop Launch Video — Share Copy Variants
 
 ### Canonical (1–3 Sentences)

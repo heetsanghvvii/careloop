@@ -29,7 +29,7 @@ export const ProductShowcase = ({ onExploreDemo }) => {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-14">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
             Full Workspace Architecture
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">
@@ -77,7 +77,7 @@ export const ProductShowcase = ({ onExploreDemo }) => {
                   {showcaseTabs.find(t => t.id === activeTab)?.label}
                 </span>
                 <span className="block text-[10px] text-gray-400">
-                  Careloop SaaS • Live Interface Simulation
+                  Interface preview with sample data
                 </span>
               </div>
             </div>
@@ -115,7 +115,7 @@ export const ProductShowcase = ({ onExploreDemo }) => {
                   <div className="p-4 rounded-2xl bg-[#FFF9F5] border border-[#FCDCC9]">
                     <span className="text-[#9E3E1B] font-bold uppercase text-[10px]">Needs Follow-up</span>
                     <div className="text-2xl font-extrabold text-[#9E3E1B] mt-1">1</div>
-                    <span className="text-[10px] text-[#9E3E1B] font-medium">&gt;3 days inactive</span>
+                    <span className="text-[10px] text-[#9E3E1B] font-medium">3+ days inactive</span>
                   </div>
                 </div>
 

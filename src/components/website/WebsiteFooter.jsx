@@ -19,11 +19,11 @@ export const WebsiteFooter = ({ onOpenEarlyAccess, onOpenPolicy, onExploreDemo }
             </div>
 
             <p className="text-xs text-[#5C6E63] leading-relaxed max-w-sm">
-              Careloop is a configurable health-program management SaaS platform that helps coaches, clinicians, and creators turn health advice into daily action.
+              Careloop is a configurable health-program management tool that helps coaches, clinicians, and creators turn health advice into daily action.
             </p>
 
             <div className="pt-2 text-[11px] text-[#7B8B80]">
-              Built with structured behavioral adherence architecture.
+              Portfolio prototype. Not a launched service.
             </div>
           </div>
 
@@ -90,7 +90,7 @@ export const WebsiteFooter = ({ onOpenEarlyAccess, onOpenPolicy, onExploreDemo }
             <strong>Medical & Health Outcome Disclaimer:</strong> Completion tracking shows self-reported behavior, not proven health outcomes. Careloop supports the professional's plan; it does not provide medical advice.
           </p>
           <p>
-            <strong>Data Protection & Regulatory Notice:</strong> Built with structured behavioral adherence architecture and designed with Indian data-protection principles in mind; not a compliance guarantee.
+            <strong>Data Protection & Regulatory Notice:</strong> This prototype has had no security or compliance review. Do not enter real client or health data.
           </p>
           <p>
             <strong>WhatsApp Integration Status:</strong> Current WhatsApp bot features operate as a simulated demo - live Meta integration not connected.
@@ -100,11 +100,11 @@ export const WebsiteFooter = ({ onOpenEarlyAccess, onOpenPolicy, onExploreDemo }
         {/* Bottom Copyright & Status */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#7B8B80]">
           <div>
-            © {new Date().getFullYear()} Careloop. All rights reserved. Early Access Validation Prototype.
+            © {new Date().getFullYear()} Careloop. Prototype.
           </div>
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#52B788]" />
-            <span>Zero-Billing Spark Architecture</span>
+            <span>Sample data only</span>
           </div>
         </div>
 

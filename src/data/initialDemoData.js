@@ -81,7 +81,7 @@ export const INITIAL_DEMO_DATA = {
       completionRate: 95,
       lastActivityDate: getIsoDateOffset(0),
       lastCheckinNote: 'Prepared Greek lentil soup with EVOO and dark leafy greens. 2.7L water hit comfortably today.',
-      notes: 'Highly compliant. Reports reduced joint stiffness after two weeks.'
+      notes: 'Logs every day. Prefers evening check-ins.'
     },
     {
       id: 'part_004',

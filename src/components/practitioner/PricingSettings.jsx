@@ -31,14 +31,14 @@ export const PricingSettings = ({ workspace, participants, onUpdatePlan }) => {
       name: 'Starter',
       price: '₹499',
       period: '/month',
-      hypothesisNote: 'Pilot pricing hypothesis - under validation',
+      hypothesisNote: 'Assumed price, not yet tested',
       limit: 25,
       description: 'Ideal for solo trainers, dietitians, or coaches launching their first structured cohort.',
       features: [
         'Up to 25 active participants',
         'Unlimited custom programs',
         'Check-in & streak tracking',
-        'Inactivity risk flags (>3 days)',
+        'Follow-up flag: below 60% or 3+ days inactive',
         'CSV workspace data export'
       ]
     },
@@ -46,7 +46,7 @@ export const PricingSettings = ({ workspace, participants, onUpdatePlan }) => {
       name: 'Growth',
       price: '₹1,499',
       period: '/month',
-      hypothesisNote: 'Pilot pricing hypothesis - under validation',
+      hypothesisNote: 'Assumed price, not yet tested',
       limit: 100,
       description: 'For growing transformation practices and multiple simultaneous health challenges.',
       features: [
@@ -54,14 +54,14 @@ export const PricingSettings = ({ workspace, participants, onUpdatePlan }) => {
         'All Starter features',
         'Category adherence analytics',
         'Multi-cohort progress logs',
-        'Priority feature roadmap access'
+        'Multi-week trends (planned)'
       ]
     },
     {
       name: 'Scale',
       price: '₹2,999',
       period: '/month',
-      hypothesisNote: 'Pilot pricing hypothesis - under validation',
+      hypothesisNote: 'Assumed price, not yet tested',
       limit: 300,
       period: '/month',
       limit: 300,
@@ -69,9 +69,9 @@ export const PricingSettings = ({ workspace, participants, onUpdatePlan }) => {
       features: [
         'Up to 300 active participants',
         'All Growth features',
-        'Extended historical data',
-        'Advanced adherence velocity',
-        'Direct founder onboarding support'
+        'Longer client history (planned)',
+        'Group comparison reports (planned)',
+        'Onboarding call (planned)'
       ]
     }
   ];
@@ -80,12 +80,12 @@ export const PricingSettings = ({ workspace, participants, onUpdatePlan }) => {
     {
       title: 'Two-Way WhatsApp Cloud Automation',
       desc: 'Deliver daily habit prompts directly on WhatsApp with webhook response handling.',
-      status: 'Coming in v2'
+      status: 'Planned'
     },
     {
-      title: 'Gemini AI Coaching Assistant',
-      desc: 'Synthesize participant check-in notes into clinical weekly adherence summaries.',
-      status: 'Coming in v2'
+      title: 'AI Follow-Up Drafts',
+      desc: 'Draft a follow-up message from the client\'s notes. The practitioner edits and sends it. Never medical advice.',
+      status: 'Planned'
     },
     {
       title: 'Advanced Biometric Wearables Sync',

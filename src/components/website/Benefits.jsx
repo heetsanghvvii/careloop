@@ -18,7 +18,7 @@ export const Benefits = () => {
     {
       title: 'Visibility',
       tagline: 'See recorded completions and engagement trends.',
-      desc: 'Track cohort adherence rates, active habit streaks, and individual check-in reflection notes in real-time. Identify who is thriving and who is struggling without manual check-in pings.',
+      desc: 'Track cohort adherence rates, active habit streaks, and individual check-in reflection notes. Identify who is thriving and who is struggling without manual check-in pings.',
       icon: IconTrendingUp
     },
     {
@@ -30,7 +30,7 @@ export const Benefits = () => {
     {
       title: 'Scalability',
       tagline: 'Manage structured programs without relying on scattered spreadsheets.',
-      desc: 'Scale from managing 5 private clients to cohorts of 50 or 100 participants with zero added administrative friction. All records stay organized under one secure workspace.',
+      desc: 'Scale from managing 5 private clients to cohorts of 50 or 100 participants without a separate chat thread for each one. All records stay in one workspace.',
       icon: IconUsers
     }
   ];
@@ -41,7 +41,7 @@ export const Benefits = () => {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-16">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-white px-3 py-1 rounded-full border border-[#D5D9D4]">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-white px-3 py-1 rounded-full border border-[#D5D9D4]">
             Measurable Coaching Outcomes
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">

@@ -90,11 +90,11 @@ export const WhatsAppLab = ({ participants, programs = [], onRecordCompletion })
       if (evaluation.action === 'TASK_COMPLETED') {
         setLastActionToast(`✅ Daily task logged! Adherence recomputed & streak updated to ${activeParticipant.streakDays + 1} days.`);
       } else if (evaluation.action === 'TASK_SKIPPED') {
-        setLastActionToast(`⏸️ Rest day logged non-punitively. Preserved clinical adherence transparency.`);
+        setLastActionToast(`Skip logged. No blame attached.`);
       } else if (evaluation.action === 'FLAG_COACH_INTERVENTION') {
-        setLastActionToast(`🚩 High-Priority Flag logged on Doctor Dashboard! Coach intervention triggered.`);
+        setLastActionToast(`Simulated: in a live version the practitioner would be told this client asked for help.`);
       } else {
-        setLastActionToast(`📝 Reflection note saved to participant's timeline.`);
+        setLastActionToast(`Simulated: a live version would save this as a note.`);
       }
 
       setTimeout(() => setLastActionToast(''), 5000);

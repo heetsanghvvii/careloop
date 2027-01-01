@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Modal } from '../Modal.jsx';
-import { IconCheckCircle, IconSparkles, IconShield } from '../Icons.jsx';
+import { IconCheckCircle, IconShield } from '../Icons.jsx';
 import { dataService } from '../../firebase/dataService.js';
+import { isConfigured } from '../../firebase/config.js';
 
 export const EarlyAccessModal = ({ isOpen, onClose }) => {
   const [name, setName] = useState('');
@@ -73,8 +74,8 @@ export const EarlyAccessModal = ({ isOpen, onClose }) => {
     <Modal
       isOpen={isOpen}
       onClose={handleResetAndClose}
-      title={submitted ? "Registration Confirmed" : "Request Early Access to Careloop"}
-      subtitle={submitted ? "Welcome to the early cohorts of Careloop." : "Be among the first health professionals and coaches to turn advice into daily follow-through."}
+      title={submitted ? "Form saved" : "Early access form"}
+      subtitle={isConfigured ? "Tell us about your practice." : "Demo form. It saves in this browser only and nothing is sent to anyone."}
       maxWidth="max-w-lg"
     >
       {submitted ? (
@@ -85,23 +86,13 @@ export const EarlyAccessModal = ({ isOpen, onClose }) => {
 
           <div className="space-y-1.5">
             <h3 className="text-lg font-bold text-[#18231C]">
-              You're on the early access priority list!
+              Thanks, {name}
             </h3>
             <p className="text-xs text-[#5C6E63] max-w-sm mx-auto leading-relaxed">
-              Thank you, <span className="font-semibold text-[#18231C]">{name}</span>. We've reserved your place for <span className="font-semibold text-[#18231C]">{email}</span> in the upcoming private onboarding cohort for {category}.
+              {isConfigured
+                ? 'Your details have been saved.'
+                : 'Your details were saved in this browser only. This is a prototype, so nobody has received them and there is no waiting list yet.'}
             </p>
-          </div>
-
-          <div className="p-4 bg-[#FAFAF8] rounded-xl border border-[#E8EAE7] text-left text-xs text-[#405347] space-y-2">
-            <div className="font-semibold text-[#18231C] flex items-center gap-1.5">
-              <IconSparkles className="w-4 h-4 text-[#2D6A4F]" />
-              Early Access Benefits:
-            </div>
-            <ul className="list-disc pl-5 space-y-1 text-[11px] text-[#5C6E63]">
-              <li>Lock in proposed early-bird pricing (starting at ₹499/mo).</li>
-              <li>Free 1-on-1 curriculum migration assistance for existing programs.</li>
-              <li>Direct founder channel for feature requests and feedback.</li>
-            </ul>
           </div>
 
           <button
@@ -197,7 +188,7 @@ export const EarlyAccessModal = ({ isOpen, onClose }) => {
           <div className="pt-2 flex items-center justify-between border-t border-[#F0F2EF]">
             <span className="text-[11px] text-gray-400 flex items-center gap-1">
               <IconShield className="w-3.5 h-3.5 text-emerald-600" />
-              Zero spam. No marketing emails are sent from this demo.
+              No emails are sent from this demo.
             </span>
 
             <div className="flex gap-2">
@@ -213,7 +204,7 @@ export const EarlyAccessModal = ({ isOpen, onClose }) => {
                 disabled={isSubmitting}
                 className="px-5 py-2 text-xs font-semibold text-white bg-[#2D6A4F] rounded-lg hover:bg-[#1B4332] transition-colors shadow-xs"
               >
-                {isSubmitting ? 'Submitting...' : 'Register for Early Access'}
+                {isSubmitting ? 'Submitting...' : 'Save'}
               </button>
             </div>
           </div>

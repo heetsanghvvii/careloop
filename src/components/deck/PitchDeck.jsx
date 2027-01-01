@@ -72,7 +72,7 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">Client Experience</span>
                   <span className="text-base font-extrabold text-[#18231C] mt-1 block">Zero App Download</span>
-                  <span className="text-gray-500 text-[11px] mt-1 block">Runs directly in mobile browsers or via Click-to-WhatsApp links.</span>
+                  <span className="text-gray-500 text-[11px] mt-1 block">Runs directly in mobile browsers.</span>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">Renewal Target</span>
@@ -161,19 +161,19 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
           tag: 'WHATSAPP ENGAGEMENT',
           title: 'The WhatsApp Strategy: Staged & Safe',
           subtitle: 'Meeting patients where they already communicate',
-          headline: 'Phase 1 provides 1-tap Click-to-WhatsApp links. Phase 2 introduces automated webhook bots.',
+          headline: 'Nothing is live on WhatsApp yet. This is the planned order.',
           content: (
             <div className="space-y-4 text-xs">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7] space-y-2">
-                  <span className="font-bold text-[10px] text-[#2D6A4F] bg-[#EBF7EE] px-2 py-0.5 rounded">PHASE 1 (LIVE TODAY)</span>
+                  <span className="font-bold text-[10px] text-[#2D6A4F] bg-[#EBF7EE] px-2 py-0.5 rounded">PHASE 1 (PLANNED)</span>
                   <h4 className="font-bold text-sm text-[#18231C]">Native Click-to-WhatsApp Deep Links</h4>
                   <p className="text-gray-500">
-                    Patients tap a button in their mobile portal to send structured check-in reports straight to their doctor's WhatsApp chat with zero setup.
+                    A button in the client view would open WhatsApp with a check-in message ready to send.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-[#FAFAF8] border border-[#2D6A4F] space-y-2">
-                  <span className="font-bold text-[10px] text-white bg-[#2D6A4F] px-2 py-0.5 rounded">PHASE 2 (ENGINE READY)</span>
+                  <span className="font-bold text-[10px] text-white bg-[#2D6A4F] px-2 py-0.5 rounded">PHASE 2 (SIMULATED)</span>
                   <h4 className="font-bold text-sm text-[#18231C]">Two-Way WhatsApp Bot</h4>
                   <p className="text-gray-500">
                     Automated keyword parsing (DONE, SKIP, HELP, STATUS). (Current status: simulated demo - live Meta integration not connected).
@@ -199,19 +199,19 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">Starter Tier</span>
                   <div className="text-xl font-extrabold text-[#18231C] mt-1">₹499 <span className="text-xs font-normal text-gray-500">/mo</span></div>
-                  <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded mt-1 inline-block">Pilot pricing hypothesis - under validation</span>
+                  <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded mt-1 inline-block">Assumed price, not yet tested</span>
                   <p className="text-gray-500 mt-2 text-[11px]">Up to 25 active patients. For solo dietitians starting out.</p>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#2D6A4F] shadow-xs">
                   <span className="font-bold text-xs text-[#18231C]">Growth Tier</span>
                   <div className="text-xl font-extrabold text-[#18231C] mt-1">₹1,499 <span className="text-xs font-normal text-gray-500">/mo</span></div>
-                  <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded mt-1 inline-block">Pilot pricing hypothesis - under validation</span>
+                  <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded mt-1 inline-block">Assumed price, not yet tested</span>
                   <p className="text-gray-500 mt-2 text-[11px]">Up to 100 active patients. For busy clinical practices.</p>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">Scale Tier</span>
                   <div className="text-xl font-extrabold text-[#18231C] mt-1">₹2,999 <span className="text-xs font-normal text-gray-500">/mo</span></div>
-                  <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded mt-1 inline-block">Pilot pricing hypothesis - under validation</span>
+                  <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded mt-1 inline-block">Assumed price, not yet tested</span>
                   <p className="text-gray-500 mt-2 text-[11px]">Up to 300 active patients. For clinics and wellness centers.</p>
                 </div>
               </div>
@@ -226,12 +226,12 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
           id: 'doc-6',
           tag: 'PILOT INVITATION',
           title: 'Join the Pioneer Practitioner Cohort',
-          subtitle: 'Onboarding 20 forward-thinking dietitians and lifestyle doctors',
-          headline: 'Experience how Careloop improves client accountability in your practice.',
+          subtitle: 'A proposed first pilot with 20 practitioners',
+          headline: 'No pilot has run yet. This is the plan for testing whether the follow-up flag changes behaviour.',
           content: (
             <div className="space-y-4 max-w-lg text-xs">
               <p className="text-[#5C6E63] leading-relaxed">
-                We are selecting 20 independent clinicians to test Careloop with their active client cohorts.
+                The proposal is to invite 20 independent practitioners to try Careloop with their own clients.
               </p>
               <div className="p-4 rounded-xl bg-[#EBF7EE] border border-[#BDE8C6] space-y-1.5 text-[#2D6A4F]">
                 <div>✓ Free plan digitization: We convert your diet charts into Careloop routines.</div>
@@ -261,7 +261,7 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
 
     investors: {
       title: 'For Seed Investors',
-      badge: '📈 Institutional Seed Deck',
+      badge: '📈 Draft, illustrative',
       slides: [
         {
           id: 'inv-1',
@@ -274,17 +274,17 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 <div className="p-3.5 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">Practitioner TAM</span>
-                  <span className="text-lg font-extrabold text-[#18231C] mt-1 block">₹1,800 Cr+</span>
+                  <span className="text-lg font-extrabold text-[#18231C] mt-1 block">Not sized yet</span>
                   <span className="text-[10px] text-amber-700 font-bold block mt-0.5">(Illustrative assumption - not validated)</span>
                 </div>
                 <div className="p-3.5 rounded-xl bg-white border border-[#2D6A4F]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">Unit Economics</span>
-                  <span className="text-lg font-extrabold text-[#2D6A4F] mt-1 block">6.8x LTV/CAC</span>
+                  <span className="text-lg font-extrabold text-[#2D6A4F] mt-1 block">3x LTV/CAC target</span>
                   <span className="text-[10px] text-amber-700 font-bold block mt-0.5">(Illustrative assumption - not validated)</span>
                 </div>
                 <div className="p-3.5 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">Retention Profile</span>
-                  <span className="text-lg font-extrabold text-[#18231C] mt-1 block">Low Net Churn</span>
+                  <span className="text-lg font-extrabold text-[#18231C] mt-1 block">6% monthly churn (assumed)</span>
                   <span className="text-[10px] text-amber-700 font-bold block mt-0.5">(Illustrative assumption - not validated)</span>
                 </div>
                 <div className="p-3.5 rounded-xl bg-white border border-[#E8EAE7]">
@@ -311,17 +311,17 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">Practitioner Universe</span>
-                  <span className="text-2xl font-extrabold text-[#18231C] mt-1 block">120K+</span>
+                  <span className="text-2xl font-extrabold text-[#18231C] mt-1 block">To be sized</span>
                   <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Dietitians & Doctors (Illustrative assumption - not validated)</span>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#2D6A4F]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">Pre-Diabetic & PCOS Base</span>
-                  <span className="text-2xl font-extrabold text-[#2D6A4F] mt-1 block">100M+</span>
+                  <span className="text-2xl font-extrabold text-[#2D6A4F] mt-1 block">To be sized</span>
                   <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Estimated population (Illustrative assumption - not validated)</span>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="text-[10px] font-bold text-gray-400 block uppercase">SaaS Market Size</span>
-                  <span className="text-2xl font-extrabold text-[#18231C] mt-1 block">₹210 Cr+</span>
+                  <span className="text-2xl font-extrabold text-[#18231C] mt-1 block">To be sized</span>
                   <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Annual potential (Illustrative assumption - not validated)</span>
                 </div>
               </div>
@@ -344,24 +344,24 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">Starter Tier</span>
                   <div className="text-xl font-extrabold text-[#18231C] mt-1">₹499 / mo</div>
-                  <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Pilot pricing hypothesis - under validation</span>
+                  <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Assumed price, not yet tested</span>
                   <span className="text-[11px] text-gray-500 mt-2 block">Cap: 25 active clients</span>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#2D6A4F]">
                   <span className="font-bold text-xs text-[#18231C]">Growth Tier</span>
                   <div className="text-xl font-extrabold text-[#18231C] mt-1">₹1,499 / mo</div>
-                  <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Pilot pricing hypothesis - under validation</span>
+                  <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Assumed price, not yet tested</span>
                   <span className="text-[11px] text-gray-500 mt-2 block">Cap: 100 active clients</span>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">Scale Tier</span>
                   <div className="text-xl font-extrabold text-[#18231C] mt-1">₹2,999 / mo</div>
-                  <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Pilot pricing hypothesis - under validation</span>
+                  <span className="text-[10px] text-amber-700 font-bold block mt-0.5">Assumed price, not yet tested</span>
                   <span className="text-[11px] text-gray-500 mt-2 block">Cap: 300 active clients</span>
                 </div>
               </div>
               <div className="p-3 bg-[#F8F9F7] rounded-xl border border-[#E8EAE7] text-[11px] text-[#7B8B80]">
-                * Modeled CAC: ₹3,200 | LTV: ₹21,600 | Payback: ~2.5 months (All numbers are illustrative assumptions - not validated).
+                * Target CAC: at or below ₹3,450 | Lifetime contribution: about ₹10,400 | Payback: about 5.5 months (All numbers are illustrative assumptions - not validated).
               </div>
             </div>
           ),
@@ -469,8 +469,8 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">30% • Product & AI</span>
-                  <div className="text-base font-bold text-[#18231C] mt-1">WhatsApp & AI Triage</div>
-                  <p className="text-gray-500 mt-1.5 text-[11px]">Meta Cloud API scale and weekly AI clinical digests.</p>
+                  <div className="text-base font-bold text-[#18231C] mt-1">WhatsApp & AI drafts</div>
+                  <p className="text-gray-500 mt-1.5 text-[11px]">Live reminders and AI-drafted follow-up messages.</p>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">20% • Operations</span>
@@ -508,8 +508,8 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">Engineering Quality</span>
-                  <div className="text-base font-bold text-[#18231C] mt-1">Zero Tech Debt</div>
-                  <p className="text-gray-500 mt-1.5 text-[11px]">Modern, fast stack (React 19, Tailwind v4, Node.js, Cloud Firestore) with zero unnecessary bloat.</p>
+                  <div className="text-base font-bold text-[#18231C] mt-1">Simple Stack</div>
+                  <p className="text-gray-500 mt-1.5 text-[11px]">Modern, fast stack (React 19, Tailwind v4, Node.js, Cloud Firestore).</p>
                 </div>
                 <div className="p-4 rounded-xl bg-white border border-[#E8EAE7]">
                   <span className="font-bold text-xs text-[#18231C]">Early Impact</span>
@@ -533,14 +533,14 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
           content: (
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
               <div className="p-4 rounded-xl bg-white border border-[#2D6A4F] space-y-2">
-                <span className="text-[10px] font-bold text-white bg-[#2D6A4F] px-2 py-0.5 rounded">PHASE 1 (COMPLETE)</span>
+                <span className="text-[10px] font-bold text-white bg-[#2D6A4F] px-2 py-0.5 rounded">PHASE 1 (PROTOTYPE)</span>
                 <h4 className="font-bold text-sm text-[#18231C]">Core Platform</h4>
                 <p className="text-gray-500 text-[11px]">
-                  Practitioner workspace, mobile portal, clinical program builder, template library, and Click-to-WhatsApp check-in links.
+                  Practitioner workspace, mobile portal, clinical program builder, and template library.
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-white border border-[#E8EAE7] space-y-2">
-                <span className="text-[10px] font-bold text-[#2D6A4F] bg-[#EBF7EE] px-2 py-0.5 rounded">PHASE 2 (READY)</span>
+                <span className="text-[10px] font-bold text-[#2D6A4F] bg-[#EBF7EE] px-2 py-0.5 rounded">PHASE 2 (SIMULATED)</span>
                 <h4 className="font-bold text-sm text-[#18231C]">Two-Way WhatsApp Bot</h4>
                 <p className="text-gray-500 text-[11px]">
                   Meta Cloud API webhooks, automated morning nudges, and response triage. (simulated demo - live Meta integration not connected).
@@ -548,9 +548,9 @@ export const PitchDeck = ({ onClose, onLaunchDemo }) => {
               </div>
               <div className="p-4 rounded-xl bg-white border border-[#E8EAE7] space-y-2">
                 <span className="text-[10px] font-bold text-gray-500 bg-gray-100 px-2 py-0.5 rounded">PHASE 3 (ROADMAP)</span>
-                <h4 className="font-bold text-sm text-[#18231C]">AI Clinical Copilot</h4>
+                <h4 className="font-bold text-sm text-[#18231C]">AI Follow-Up Drafts</h4>
                 <p className="text-gray-500 text-[11px]">
-                  Gemini AI summaries of participant check-in reflections into weekly clinical briefs with automated risk flagging.
+                  Draft a follow-up message from the client's notes. The practitioner edits and sends it. Never medical advice.
                 </p>
               </div>
             </div>

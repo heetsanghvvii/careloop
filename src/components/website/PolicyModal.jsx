@@ -35,7 +35,7 @@ export const PolicyModal = ({ isOpen, onClose, policyType }) => {
             <div>
               <h4 className="font-bold text-sm text-[#18231C] mb-1">2. Workspace Isolation & Multi-Tenancy</h4>
               <p>
-                Each practitioner workspace operates within an isolated tenant partition. Access is governed by Cloud Firestore security rules ensuring that one coaching practice can never read or query records belonging to another practice.
+                The draft Firestore rules are written so that one practice cannot read another practice's records. They have been tested with a local script, not in a live deployment.
               </p>
             </div>
 
@@ -47,7 +47,7 @@ export const PolicyModal = ({ isOpen, onClose, policyType }) => {
             </div>
 
             <div>
-              <h4 className="font-bold text-sm text-[#18231C] mb-1">5. Data Protection Notice</h4>
+              <h4 className="font-bold text-sm text-[#18231C] mb-1">4. Data Protection Notice</h4>
               <p>
                 Careloop is designed with Indian data-protection principles in mind; not a compliance guarantee. Export features allow practitioners to retrieve cohort data in open CSV formats.
               </p>

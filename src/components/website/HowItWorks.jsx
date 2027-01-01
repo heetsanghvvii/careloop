@@ -64,7 +64,7 @@ export const HowItWorks = ({ onExploreDemo }) => {
       preview: {
         badge: 'Cohort Analytics',
         name: 'Risk Detection Rule Active',
-        detail: 'Adherence <60% or inactive >3 days flagged on dashboard'
+        detail: 'Adherence <60% or inactive 3+ days flagged on dashboard'
       }
     }
   ];
@@ -78,7 +78,7 @@ export const HowItWorks = ({ onExploreDemo }) => {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-16">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-[#EBF7EE] px-3 py-1 rounded-full border border-[#D8F3DC]">
             Simple 4-Step Methodology
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">

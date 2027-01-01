@@ -70,10 +70,10 @@ export const SignInModal = ({ isOpen, onClose, onLaunchDemo, onLaunchParticipant
             >
               <div>
                 <div className="font-bold text-xs flex items-center gap-1.5 text-[#1B4332]">
-                  🩺 Create Practice Workspace (Self-Serve)
+                  Create Practice Workspace (Self-Serve)
                 </div>
                 <div className="text-[11px] text-[#5C6E63]">
-                  Guided 3-minute setup: branding, intake questions & protocols
+                  Guided setup: branding, intake questions & protocols
                 </div>
               </div>
               <span className="text-xs font-bold text-[#2D6A4F] group-hover:translate-x-0.5 transition-transform">→</span>
@@ -90,10 +90,10 @@ export const SignInModal = ({ isOpen, onClose, onLaunchDemo, onLaunchParticipant
             >
               <div>
                 <div className="font-bold text-xs flex items-center gap-1.5 text-white">
-                  👑 Founder & Operator Command Center
+                  Operator view (mock data)
                 </div>
                 <div className="text-[11px] text-[#A3B18A]">
-                  Manage business metrics, lead pipeline & pitch doctors
+                  How a multi-clinic view could look. Every clinic is made up.
                 </div>
               </div>
               <span className="text-xs font-bold text-[#52B788] group-hover:translate-x-0.5 transition-transform">→</span>
@@ -140,7 +140,7 @@ export const SignInModal = ({ isOpen, onClose, onLaunchDemo, onLaunchParticipant
         </div>
 
         <div className="pt-2 text-center text-[11px] text-gray-400">
-          {isConfigured ? 'Connected to live Firebase Cloud database.' : 'Operating in secure offline sandbox mode.'}
+          {isConfigured ? 'Connected to live Firebase Cloud database.' : 'Demo mode: data stays in this browser.'}
         </div>
       </div>
     </Modal>

@@ -13,12 +13,12 @@ export const PricingSection = ({ onOpenEarlyAccess, onExploreDemo }) => {
       desc: 'Ideal for solo trainers, dietitians, or coaches launching their first structured cohort.',
       features: [
         'Up to 25 active participants',
-        'All 4 curated starter protocol templates',
+        '6 sample starter templates',
         'Unlimited program creation',
         'Daily task checklist & notes',
-        'Risk flag for inactivity (>3 days)',
+        'Follow-up flag: below 60% or 3+ days inactive',
         'CSV workspace data export',
-        'Simulated reminder automation'
+        'Reminder simulator'
       ]
     },
     {
@@ -26,16 +26,16 @@ export const PricingSection = ({ onOpenEarlyAccess, onExploreDemo }) => {
       price: '₹1,499',
       period: '/month',
       capacity: 'Up to 100 active participants',
-      badge: 'Most Popular',
+      badge: 'Middle tier',
       popular: true,
       desc: 'For growing transformation practices and multiple simultaneous health challenges.',
       features: [
         'Up to 100 active participants',
         'Everything in Starter',
         'Category-specific adherence analytics',
-        'Multi-week trend forecasts',
-        'Priority onboarding support',
-        'Upcoming WhatsApp preview access'
+        'Multi-week trends (planned)',
+        'Onboarding support (planned)',
+        'WhatsApp reminders (planned)'
       ]
     },
     {
@@ -49,17 +49,17 @@ export const PricingSection = ({ onOpenEarlyAccess, onExploreDemo }) => {
       features: [
         'Up to 300 active participants',
         'Everything in Growth',
-        'Extended participant history',
-        'Advanced adherence velocity',
-        'Direct founder onboarding call',
-        'Early access to Team permissions'
+        'Longer client history (planned)',
+        'Group comparison reports (planned)',
+        'Onboarding call (planned)',
+        'Team permissions (planned)'
       ]
     }
   ];
 
   const plannedAddons = [
     { name: 'WhatsApp Cloud Automation', desc: 'Deliver daily habit prompts via WhatsApp API' },
-    { name: 'Gemini AI Coaching Assistant', desc: 'Synthesize participant check-in notes' },
+    { name: 'AI Follow-Up Drafts', desc: 'Draft a message from client notes for the practitioner to edit and send' },
     { name: 'Custom Domain & Branding', desc: 'Host client portals on your custom URL' },
     { name: 'Team Access & Staff Coaches', desc: 'Delegate programs across multiple trainers' }
   ];
@@ -70,14 +70,14 @@ export const PricingSection = ({ onOpenEarlyAccess, onExploreDemo }) => {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-16">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-white px-3 py-1 rounded-full border border-[#D5D9D4]">
-            Pilot pricing hypothesis - under validation
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2D6A4F] bg-white px-3 py-1 rounded-full border border-[#D5D9D4]">
+            Assumed price, not yet tested
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#18231C] tracking-tight">
             Plans that grow with your program.
           </h2>
           <p className="text-sm sm:text-base text-[#5C6E63] leading-relaxed">
-            Proposed early-access pricing hypotheses designed around active participant enrollment. No per-seat penalties.
+            Priced by active clients, with no per-seat charge. These prices are assumptions and nobody is being charged.
           </p>
           <p className="text-xs text-[#7B8B80] italic">
             Completion tracking shows self-reported behavior, not proven health outcomes. Careloop supports the professional's plan; it does not provide medical advice.
@@ -116,7 +116,7 @@ export const PricingSection = ({ onOpenEarlyAccess, onExploreDemo }) => {
                   <span className="text-xs text-[#5C6E63] font-medium">{tier.period}</span>
                 </div>
                 <div className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full inline-block mt-1">
-                  Pilot pricing hypothesis - under validation
+                  Assumed price, not yet tested
                 </div>
                 <div className="text-xs font-bold text-[#2D6A4F] mt-1.5">
                   {tier.capacity}
@@ -138,14 +138,14 @@ export const PricingSection = ({ onOpenEarlyAccess, onExploreDemo }) => {
 
               <div className="mt-8 pt-6 border-t border-[#F0F2EF] space-y-2">
                 <button
-                  onClick={onOpenEarlyAccess}
+                  onClick={onExploreDemo}
                   className={`w-full py-3 rounded-xl text-xs font-bold transition-colors ${
                     tier.popular
                       ? 'bg-[#2D6A4F] text-white hover:bg-[#1B4332] shadow-sm'
                       : 'bg-[#EBF7EE] text-[#1B4332] hover:bg-[#D8F3DC]'
                   }`}
                 >
-                  Reserve {tier.name} Early Access
+                  Try {tier.name} in the demo
                 </button>
               </div>
             </div>
@@ -176,7 +176,7 @@ export const PricingSection = ({ onOpenEarlyAccess, onExploreDemo }) => {
 
         {/* Pricing Transparency Disclaimer */}
         <div className="mt-8 text-center text-xs text-[#7B8B80] max-w-2xl mx-auto leading-relaxed">
-          * These pricing tiers are early-access validation hypotheses. No credit card is required to register, and live payment processing is not connected during this initial prototype phase.
+          * Prices are assumptions to be tested. No payment system is connected.
         </div>
 
       </div>

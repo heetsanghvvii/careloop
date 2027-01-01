@@ -64,7 +64,7 @@ export const WebsiteHero = ({ onExploreDemo, onOpenEarlyAccess }) => {
                 One place to assign, track, and improve follow-through.
               </span>
               <span className="hidden sm:inline text-gray-300">•</span>
-              <span className="hidden sm:inline">No credit card required</span>
+              <span className="hidden sm:inline">Runs in your browser, no sign-up</span>
             </div>
 
           </div>
@@ -85,8 +85,7 @@ export const WebsiteHero = ({ onExploreDemo, onOpenEarlyAccess }) => {
                     <div className="w-2.5 h-2.5 rounded-full bg-gray-300" />
                     <div className="w-2.5 h-2.5 rounded-full bg-gray-300" />
                     <div className="w-2.5 h-2.5 rounded-full bg-gray-300" />
-                    <span className="ml-2 font-mono text-[10px] text-gray-400">app.careloop.health/workspace</span>
-                    <span className="ml-2 px-1.5 py-0.5 rounded bg-amber-50 border border-amber-300 text-[9px] font-bold text-amber-800 uppercase tracking-wide">Synthetic preview · sample data</span>
+                                        <span className="ml-2 px-1.5 py-0.5 rounded bg-amber-50 border border-amber-300 text-[9px] font-bold text-amber-800 uppercase tracking-wide">Sample data</span>
                   </div>
 
                   {/* Interactive View Toggle */}
@@ -130,7 +129,7 @@ export const WebsiteHero = ({ onExploreDemo, onOpenEarlyAccess }) => {
                       <div className="p-3 rounded-xl bg-[#FFF9F5] border border-[#FCDCC9]">
                         <span className="text-[10px] uppercase font-bold text-[#9E3E1B] block">Needs Follow-up</span>
                         <span className="text-xl font-extrabold text-[#9E3E1B]">1</span>
-                        <span className="text-[9px] text-[#9E3E1B] font-medium block mt-0.5">&gt;3d Inactive</span>
+                        <span className="text-[9px] text-[#9E3E1B] font-medium block mt-0.5">3+ days inactive</span>
                       </div>
                     </div>
 

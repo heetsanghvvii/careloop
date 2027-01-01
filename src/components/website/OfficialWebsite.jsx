@@ -31,50 +31,21 @@ export const OfficialWebsite = ({
   return (
     <div className="min-h-screen bg-[#FBFBFA] text-[#18231C]">
       
-      {/* Top Banner with direct demo trigger & Firebase setup indicator */}
+      {/* Prototype status and the two demo entry points */}
       <div className="bg-[#1B4332] text-[#D8F3DC] text-xs py-2 px-4 text-center font-medium flex flex-wrap items-center justify-center gap-2">
-        <span className="w-2 h-2 rounded-full bg-[#52B788] animate-ping" />
-        <span>Careloop Official Marketing Website • Live Online</span>
-        <span className="text-white/40">•</span>
-        <button 
+        <span>Working prototype. Sample data only, and WhatsApp is simulated.</span>
+        <button
           onClick={onExploreDemo}
           className="text-white font-bold underline hover:text-[#52B788]"
         >
-          Doctor Sandbox →
+          Practitioner demo
         </button>
-        {onOpenOnboarding && (
-          <>
-            <span className="text-white/40">•</span>
-            <button 
-              onClick={onOpenOnboarding}
-              className="text-[#52B788] font-bold underline hover:text-white"
-            >
-              🩺 Doctor Self-Serve Onboarding →
-            </button>
-          </>
-        )}
-        {onLaunchFounder && (
-          <>
-            <span className="text-white/40">•</span>
-            <button 
-              onClick={onLaunchFounder}
-              className="text-[#D8F3DC] font-bold underline hover:text-white"
-            >
-              👑 Founder HQ →
-            </button>
-          </>
-        )}
-        {onOpenPitchDeck && (
-          <>
-            <span className="text-white/40">•</span>
-            <button 
-              onClick={onOpenPitchDeck}
-              className="text-[#D8F3DC] font-bold underline hover:text-white"
-            >
-              📊 Pitch Decks (3) →
-            </button>
-          </>
-        )}
+        <button
+          onClick={onLaunchParticipant}
+          className="text-white font-bold underline hover:text-[#52B788]"
+        >
+          Client demo
+        </button>
       </div>
 
       {/* Navigation */}
@@ -82,8 +53,6 @@ export const OfficialWebsite = ({
         onOpenEarlyAccess={() => setIsEarlyAccessOpen(true)}
         onOpenSignIn={() => setIsSignInOpen(true)}
         onExploreDemo={onExploreDemo}
-        onOpenPitchDeck={onOpenPitchDeck}
-        onOpenOnboarding={onOpenOnboarding}
       />
 
       {/* Main Content Sections */}

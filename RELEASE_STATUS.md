@@ -1,4 +1,6 @@
-# Careloop Autonomous Release Status
+# Careloop Release Status
+
+> Historical build log. For the current product view, see [README.md](README.md) and [docs/PRD.md](docs/PRD.md).
 
 ## Current Phase
 Phase 10: Deck Audit Remediation in Standalone pitch-decks.html (Complete)
@@ -101,7 +103,7 @@ Phase 10: Deck Audit Remediation in Standalone pitch-decks.html (Complete)
      - Implemented Meta webhook HMAC SHA-256 signature verification (`X-Hub-Signature-256`).
      - Enforced strict `simulateOnly: true` guardrail ensuring `/api/bot/simulate` can never trigger real Meta API calls.
      - Implemented 64KB maximum payload limit to guard against memory exhaustion.
-     - Tightened CORS headers to restrict access to trusted origins (`http://localhost:3000`, `https://sheetsanghvvii.github.io`, `https://careloop-health.web.app`) and eliminated open wildcard access.
+     - Tightened CORS headers to restrict access to trusted origins (`http://localhost:3000`, `https://heetsanghvvii.github.io`, `https://careloop-health.web.app`) and eliminated open wildcard access.
      - Sanitized Port 4000 gateway landing page to remove plain text tokens.
 4. **Clinical & Health Claim Honesty Pass**:
    - Replaced all unverified "evidence-based" and "clinically proven" marketing language across templates and components.
@@ -167,7 +169,7 @@ Phase 10: Deck Audit Remediation in Standalone pitch-decks.html (Complete)
 ## Deployment Status
 - **Remote Push Lock**: **ACTIVE (PARKED)** per standing directive from owner's product lead. All future commits will remain strictly local; zero pushes to GitHub or any public remote until owner confirms via WhatsApp.
 - **Firebase Hosting Public Deployment**: **BLOCKED** as instructed (Condition 9) pending user confirmation of `careloop-health` project ID, interactive `firebase login`, and verification of no-cost Spark plan limits.
-- **GitHub Pages Deployment**: **ACTIVE & VERIFIED LIVE** at `https://sheetsanghvvii.github.io/careloop/` (HTTP 200, strictly ₹0 spend under standard public repository features).
+- **GitHub Pages Deployment**: **ACTIVE & VERIFIED LIVE** at `https://heetsanghvvii.github.io/careloop/` (HTTP 200, strictly ₹0 spend under standard public repository features).
 - **Local Preview**: `http://localhost:3000/` (Vite client) and `http://localhost:4000/` (WhatsApp simulation server).
 
 ## Unresolved Risks

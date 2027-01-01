@@ -96,11 +96,9 @@ export const ParticipantPortal = ({
   ];
 
   // Adherence calculation
-  const totalMyCompletions = myCompletions.length;
   const completedCount = myCompletions.filter(c => c.status === 'completed').length;
-  const adherenceRate = totalMyCompletions > 0 
-    ? Math.round((completedCount / totalMyCompletions) * 100) 
-    : participant.completionRate || 0;
+  // Same number the practitioner sees.
+  const adherenceRate = participant.completionRate || 0;
 
   // Handle task status update
   const handleUpdateTaskStatus = async (taskId, newStatus) => {
@@ -123,10 +121,10 @@ export const ParticipantPortal = ({
             <button
               onClick={onBackToPractitioner}
               className="p-1.5 text-gray-400 hover:text-[#18231C] hover:bg-[#F4F6F3] rounded-lg transition-colors flex items-center gap-1 text-xs font-semibold"
-              title="Return to Practitioner View"
+              title="Leave the client view"
             >
               <IconArrowLeft className="w-4 h-4" />
-              <span className="hidden sm:inline">Exit to Practice</span>
+              <span className="hidden sm:inline">Exit demo</span>
             </button>
             <div className="border-l border-gray-200 pl-3">
               <span className="text-sm font-extrabold text-[#18231C]">
@@ -429,7 +427,7 @@ export const ParticipantPortal = ({
                           <span className="font-semibold text-gray-700">{comp.date}</span>
                         </div>
                         <div className="font-medium text-[#18231C] mt-1">
-                          Task: {comp.taskId}
+                          {programTasks.find(t => t.id === comp.taskId)?.title || comp.taskId}
                         </div>
                         {comp.note && (
                           <div className="text-gray-600 italic text-[11px] mt-1 bg-[#FAFAF8] p-2 rounded-lg border border-gray-100">

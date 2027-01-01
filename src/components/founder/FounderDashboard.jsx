@@ -93,7 +93,7 @@ export const FounderDashboard = ({
       patientVolume: '25-50',
       painPoint: 'Patients drop off home rehabilitation exercises due to mild soreness',
       createdAt: '2026-10-25T11:15:00Z',
-      status: 'Pitched on WhatsApp'
+      status: 'Sample'
     },
     {
       id: 'pitch_003',
@@ -142,11 +142,11 @@ export const FounderDashboard = ({
               <div className="flex items-center gap-2">
                 <span className="font-bold text-base tracking-tight">Careloop HQ</span>
                 <span className="px-2 py-0.5 rounded-full bg-[#EBF7EE] text-[#1B4332] text-[10px] font-extrabold uppercase tracking-wider">
-                  👑 Founder & Operator
+                  Mock data
                 </span>
               </div>
               <p className="text-[11px] text-[#A3B18A] hidden sm:block">
-                Master Business Operations & Doctor Pitch Generator
+                Concept screen with made-up clinics
               </p>
             </div>
           </div>
@@ -201,49 +201,51 @@ export const FounderDashboard = ({
 
       {/* Main Container */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+        <div role="note" className="p-4 rounded-2xl bg-amber-50 border border-amber-300 text-sm text-amber-900">
+          <strong>Mock data.</strong> Every clinic, doctor, lead and number on this page is made up to show how an operator view could look. Careloop has no customers.
+        </div>
         
         {/* Welcome Banner & KPI Stats Grid */}
         <div className="space-y-4">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <h1 className="text-2xl sm:text-3xl font-extrabold text-[#18231C]">
-                Founder Command Center
+                Operator view
               </h1>
               <p className="text-xs text-gray-500 mt-0.5">
-                Manage all clinics, generate tailored clinical pitches, and track patient adherence across the Careloop ecosystem.
+                A concept for running several clinics from one place.
               </p>
             </div>
 
             <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#2D6A4F] animate-pulse" />
-              <span className="text-xs font-bold text-[#2D6A4F]">Serverless Cloud Mode (Spark free tier)</span>
+                            <span className="text-xs font-bold text-[#2D6A4F]">Runs in this browser</span>
             </div>
           </div>
 
           {/* 5 KPI Stat Cards */}
           <div className="grid grid-cols-2 lg:grid-cols-5 gap-3.5">
             <div className="p-4 rounded-2xl bg-white border border-[#E8EAE7] shadow-xs">
-              <div className="text-[11px] font-bold uppercase text-gray-400">Clinics Onboarded</div>
+              <div className="text-[11px] font-bold uppercase text-gray-400">Sample clinics</div>
               <div className="text-2xl font-black text-[#18231C] mt-1">{totalClinics}</div>
-              <div className="text-[10px] text-[#2D6A4F] font-semibold mt-0.5">Across 4 metros</div>
+              <div className="text-[10px] text-[#2D6A4F] font-semibold mt-0.5">Made up</div>
             </div>
 
             <div className="p-4 rounded-2xl bg-white border border-[#E8EAE7] shadow-xs">
-              <div className="text-[11px] font-bold uppercase text-gray-400">Managed Patients</div>
+              <div className="text-[11px] font-bold uppercase text-gray-400">Sample clients</div>
               <div className="text-2xl font-black text-[#18231C] mt-1">{totalManagedPatients}</div>
               <div className="text-[10px] text-gray-500 font-semibold mt-0.5">Active cohort clients</div>
             </div>
 
             <div className="p-4 rounded-2xl bg-white border border-[#E8EAE7] shadow-xs">
-              <div className="text-[11px] font-bold uppercase text-gray-400">Network Adherence</div>
+              <div className="text-[11px] font-bold uppercase text-gray-400">Sample adherence</div>
               <div className="text-2xl font-black text-[#2D6A4F] mt-1">{avgAdherence}%</div>
               <div className="text-[10px] text-gray-500 font-semibold mt-0.5">Daily check-in rate</div>
             </div>
 
             <div className="p-4 rounded-2xl bg-white border border-[#E8EAE7] shadow-xs">
-              <div className="text-[11px] font-bold uppercase text-gray-400">Doctor Inbound Leads</div>
+              <div className="text-[11px] font-bold uppercase text-gray-400">Sample leads</div>
               <div className="text-2xl font-black text-[#18231C] mt-1">{leadsCount}</div>
-              <div className="text-[10px] text-[#2D6A4F] font-semibold mt-0.5">Website applications</div>
+              <div className="text-[10px] text-[#2D6A4F] font-semibold mt-0.5">Made-up entries</div>
             </div>
 
             <div className="p-4 rounded-2xl bg-white border border-[#E8EAE7] shadow-xs col-span-2 lg:col-span-1">
@@ -264,7 +266,7 @@ export const FounderDashboard = ({
                 : 'border-transparent text-gray-500 hover:text-gray-900'
             }`}
           >
-            <span>🎯 Hyper-Personalized Doctor Pitches</span>
+            <span>🎯 Sample pitches</span>
             <span className="px-1.5 py-0.2 rounded-full bg-[#EBF7EE] text-[#2D6A4F] text-[10px]">
               {savedPitches.length}
             </span>
@@ -278,7 +280,7 @@ export const FounderDashboard = ({
                 : 'border-transparent text-gray-500 hover:text-gray-900'
             }`}
           >
-            <span>🏥 Clinic Network Directory</span>
+            <span>🏥 Sample clinics</span>
             <span className="px-1.5 py-0.2 rounded-full bg-gray-100 text-gray-600 text-[10px]">
               {clinics.length}
             </span>
@@ -292,7 +294,7 @@ export const FounderDashboard = ({
                 : 'border-transparent text-gray-500 hover:text-gray-900'
             }`}
           >
-            <span>📥 Early Access Inbound Pipeline</span>
+            <span>📥 Sample leads</span>
             <span className="px-1.5 py-0.2 rounded-full bg-amber-100 text-amber-800 text-[10px]">
               {leadsCount}
             </span>
@@ -306,7 +308,7 @@ export const FounderDashboard = ({
                 : 'border-transparent text-gray-500 hover:text-gray-900'
             }`}
           >
-            📊 SaaS Unit Economics & Pricing Model
+            📊 Unit economics (assumptions)
           </button>
         </div>
 
@@ -319,7 +321,7 @@ export const FounderDashboard = ({
                   Doctor Outreach & Instant Pitch Decks
                 </h2>
                 <p className="text-xs text-gray-500 mt-0.5">
-                  Generate tailored, specialty-specific presentations in 10 seconds. Each deck includes customized drop-off insights, practice revenue assumptions, and a live WhatsApp simulator.
+                  Generate tailored, specialty-specific presentations in 10 seconds. Each deck includes customized drop-off insights, practice revenue assumptions, and a WhatsApp simulator.
                 </p>
               </div>
 
@@ -383,7 +385,7 @@ export const FounderDashboard = ({
             <div className="flex items-center justify-between bg-white p-5 rounded-2xl border border-[#E8EAE7]">
               <div>
                 <h2 className="text-base font-bold text-[#18231C]">
-                  Careloop Multi-Clinic Network
+                  Sample clinics
                 </h2>
                 <p className="text-xs text-gray-500 mt-0.5">
                   Inspect each clinic's active cohort, patient follow-through index, and jump into their clinical dashboard.
@@ -448,10 +450,10 @@ export const FounderDashboard = ({
           <div className="space-y-4">
             <div className="bg-white p-5 rounded-2xl border border-[#E8EAE7]">
               <h2 className="text-base font-bold text-[#18231C]">
-                Marketing Website Early Access Submissions
+                Sample early access entries
               </h2>
               <p className="text-xs text-gray-500 mt-0.5">
-                Doctors, dietitians, and clinic founders who requested early access from the landing page form.
+                Made-up entries, plus anything saved through the demo form in this browser.
               </p>
             </div>
 
@@ -536,7 +538,7 @@ export const FounderDashboard = ({
                 Careloop Business Model & Unit Economics
               </h2>
               <p className="text-xs text-gray-600 leading-relaxed max-w-3xl">
-                Careloop is built on negative net-churn SaaS economics: as a practitioner's active patient cohort expands, they naturally upgrade their subscription tier.
+                Every figure here is an assumption. At a 70/25/5 mix of Starter, Growth and Scale, average revenue is about ₹874 a month and variable cost about ₹252, which leaves about ₹622 (71%). With 6% monthly churn a practitioner stays about 17 months, worth about ₹10,400 in contribution. That sets a target acquisition cost at or below about ₹3,450.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
@@ -547,7 +549,7 @@ export const FounderDashboard = ({
                 </div>
 
                 <div className="p-5 rounded-xl bg-[#EBF7EE] border border-[#BDE8C6]">
-                  <div className="text-xs font-bold text-[#2D6A4F] uppercase">Growth Tier (Sweet Spot)</div>
+                  <div className="text-xs font-bold text-[#2D6A4F] uppercase">Growth Tier</div>
                   <div className="text-2xl font-black text-[#1B4332] mt-1">₹1,499 <span className="text-xs font-normal text-gray-500">/ mo</span></div>
                   <p className="text-xs text-[#2D6A4F] mt-2">Up to 100 active patients. Established clinics, busy dietetic OPDs.</p>
                 </div>
@@ -560,7 +562,7 @@ export const FounderDashboard = ({
               </div>
 
               <div className="p-4 rounded-xl bg-[#FAFAF8] border border-gray-200 text-xs text-gray-500 space-y-1">
-                <div>* All financial figures are pilot pricing hypotheses under active market validation.</div>
+                <div>* Nothing here has been tested with paying customers.</div>
                 <div>* Demo runs on Firebase Spark + GitHub Pages free tiers; production infrastructure spend depends on usage and is not guaranteed.</div>
               </div>
             </div>

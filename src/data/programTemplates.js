@@ -51,7 +51,7 @@ export const DEFAULT_PROGRAM_TEMPLATES = [
     title: '6-Week Strength & Functional Mobility',
     category: 'Fitness & Conditioning',
     durationDays: 42,
-    description: 'Progressive overload training paired with daily joint decompression, designed for sustainable athletic capacity and posture alignment.',
+    description: 'Sample strength plan with daily mobility work, for a trainer to review and change. Example only, not individual advice.',
     guidelines: 'Prioritize form and controlled eccentrics over weight load. Log weights and rate of perceived exertion (RPE 7-8).',
     isTemplate: true,
     tasks: [
@@ -74,7 +74,7 @@ export const DEFAULT_PROGRAM_TEMPLATES = [
       {
         id: 'task-f3',
         title: 'Daily Non-Exercise Steps (NEAT)',
-        description: 'Accumulate target daily movement steps across the day to support glycemic recovery.',
+        description: 'Accumulate target daily movement steps across the day.',
         frequency: 'Daily',
         category: 'Movement',
         targetMetric: '8,000 - 10,000 steps'
@@ -94,13 +94,13 @@ export const DEFAULT_PROGRAM_TEMPLATES = [
     title: 'Mediterranean-Style Illustrative Meal Plan (Demo)',
     category: 'Nutrition & Dietetics',
     durationDays: 28,
-    description: 'Whole-food dietary program centered on polyphenol-rich vegetables, extra virgin olive oil, wild-caught omega-3s, and gut-microbiome diversity.',
-    guidelines: 'Aim for 30 unique plant foods per week. Avoid ultra-processed seed oils and refined sugars. Sit down and chew slowly.',
+    description: 'Sample Mediterranean-style eating plan for a dietitian to review and change. Example only, not individual advice.',
+    guidelines: 'Aim for 30 unique plant foods per week. Sit down and chew slowly.',
     isTemplate: true,
     tasks: [
       {
         id: 'task-n1',
-        title: 'Microbiome Diversity Target (3+ Veggies/Meal)',
+        title: 'Vegetable Variety Target (3+ Veggies/Meal)',
         description: 'Incorporate at least 3 distinct vegetable or leafy green varieties into lunch and dinner.',
         frequency: 'Daily',
         category: 'Nutrition',
@@ -137,7 +137,7 @@ export const DEFAULT_PROGRAM_TEMPLATES = [
     title: 'Illustrative Low-Back & Core Plan (Demo)',
     category: 'Physiotherapy & Rehab',
     durationDays: 30,
-    description: 'Sample illustrative McKenzie and McGill Big 3 exercise sequence for practitioner review and customization to alleviate non-specific lower back stiffness. (Example template; not individualized medical advice).',
+    description: 'Sample illustrative McKenzie and McGill Big 3 exercise sequence for a practitioner to review and change. (Example template; not individualized medical advice).',
     guidelines: 'Move strictly within pain-free active range of motion. Zero sharp pain. If discomfort occurs, stop and log in your check-in notes.',
     isTemplate: true,
     tasks: [

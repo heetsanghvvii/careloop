@@ -81,7 +81,7 @@ export const LandingPage = ({ onExploreDemo, onOpenFirebaseModal }) => {
         'All 4 core program templates',
         'Unlimited program creation',
         'Daily task checklist & notes',
-        'Participant risk detection (>3 days)',
+        'Participant risk detection (3+ days)',
         'CSV workspace data export',
         'Simulated reminder automation'
       ]
@@ -91,7 +91,7 @@ export const LandingPage = ({ onExploreDemo, onOpenFirebaseModal }) => {
       price: '₹1,499',
       period: '/month',
       capacity: 'Up to 100 active participants',
-      badge: 'Most Popular',
+      badge: 'Middle tier',
       popular: true,
       features: [
         'Everything in Starter',

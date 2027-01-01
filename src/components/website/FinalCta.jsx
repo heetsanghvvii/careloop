@@ -39,7 +39,7 @@ export const FinalCta = ({ onOpenEarlyAccess, onExploreDemo }) => {
         </div>
 
         <div className="pt-2 text-xs text-[#A3E4D7]">
-          Early cohort onboarding • Free sandbox preview • Zero card required
+          Prototype with sample data. Nothing to install.
         </div>
       </div>
     </section>

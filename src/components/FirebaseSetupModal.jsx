@@ -167,7 +167,7 @@ export const FirebaseSetupModal = ({ isOpen, onClose }) => {
             </button>
           </div>
           <p className="text-xs text-[#5C6E63]">
-            A complete set of production-tested, workspace-isolated Firestore security rules has been prepared in <code className="bg-gray-100 px-1 py-0.5 rounded text-[11px]">firestore.rules</code> in this repository. Paste them directly into your Firebase Console Rules editor to enforce workspace isolation.
+            A complete set of draft, workspace-isolated Firestore security rules has been prepared in <code className="bg-gray-100 px-1 py-0.5 rounded text-[11px]">firestore.rules</code> in this repository. Paste them directly into your Firebase Console Rules editor to enforce workspace isolation.
           </p>
         </div>
       </div>

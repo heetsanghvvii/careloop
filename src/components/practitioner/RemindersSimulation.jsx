@@ -87,14 +87,14 @@ export const RemindersSimulation = ({
         </div>
       )}
 
-      {/* Notice Banner: Technical Integrity & Zero-Billing Guarantee */}
+      {/* Simulator notice */}
       <div className="p-4 rounded-2xl bg-[#F8F9F7] border border-[#E8EAE7] text-xs text-[#5C6E63] space-y-2">
         <div className="flex items-center gap-1.5 font-bold text-[#18231C] text-sm">
           <IconShield className="w-4 h-4 text-[#2D6A4F]" />
-          Infrastructure Architecture Notice
+          This is a simulator
         </div>
         <p className="leading-relaxed">
-          True automated background SMS/WhatsApp delivery requires paid third-party infrastructure (Twilio / WhatsApp Cloud API / Cloud Functions cron queues). In strict compliance with the ₹0 budget constraint, Careloop operates an interactive <strong>High-Fidelity Reminder Simulator</strong>. You can configure scheduled reminder copy, preview participant notifications, and simulate participant replies (e.g. "Done", "Skipped", "Need help") to observe how real-time adherence recalculates.
+          Nothing here is sent. Real reminders would need the WhatsApp Cloud API or an SMS provider, plus a scheduler. Use this page to write a reminder, preview it, and simulate a client reply ("Done", "Skipped" or "Need help") to see how the client record changes.
         </p>
       </div>
 

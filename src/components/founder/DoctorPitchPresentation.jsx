@@ -116,13 +116,13 @@ We built Careloop specifically to solve the patient follow-through gap between c
 
 The open question we are exploring with clinics: ${currentInsight.dropoffStat}
 
-Careloop gives your practice a 100% WhatsApp-native check-in loop:
+Careloop is a working prototype. The WhatsApp part is simulated today and would work like this:
 1. You assign your custom ${currentInsight.solutionProtocol} via a printable clinic QR stand at your desk.
-2. Your patients check in daily on WhatsApp (e.g. replying "Done" or "Help") without downloading any new app.
+2. Your patients would check in daily on WhatsApp (e.g. replying "Done" or "Help") without downloading any new app.
 3. Your dashboard alerts you immediately if a patient drops off for 3 consecutive days.
 
-We prepared a personalized interactive pilot deck for ${clinicName}:
-https://sheetsanghvvii.github.io/careloop/
+Here is the demo, with sample data, for ${clinicName}:
+https://heetsanghvvii.github.io/careloop/
 
 Would you be open to a 10-minute demonstration this week?`;
 
@@ -143,7 +143,7 @@ PROBLEM DIAGNOSIS:
 
 CARELOOP INTERVENTION:
 • Protocol: ${currentInsight.solutionProtocol}
-• Check-in Channel: WhatsApp Native (No App Store barrier)
+• Check-in Channel: WhatsApp (planned; simulated in the demo)
 • Clinical Dashboard: Real-time adherence scores, red-flag triage, and clinic QR stand
 
 PRACTICE IMPACT ASSUMPTIONS (NOT FORECASTS):
@@ -207,7 +207,7 @@ PRACTICE IMPACT ASSUMPTIONS (NOT FORECASTS):
                   </span>
                 </h1>
                 <p className="text-base sm:text-lg text-gray-600 mt-3 max-w-2xl">
-                  A frictionless, WhatsApp-native adherence loop designed specifically for the clinical workflow at <strong>{clinicName}</strong> ({city}).
+                  A daily follow-through loop (WhatsApp part simulated) for <strong>{clinicName}</strong> ({city}).
                 </p>
               </div>
 
@@ -390,7 +390,7 @@ PRACTICE IMPACT ASSUMPTIONS (NOT FORECASTS):
 
                 <div className="p-5 rounded-2xl bg-[#F8F9F7] border border-[#E8EAE7] text-center">
                   <div className="text-xs font-semibold text-gray-500 uppercase">Staff Time Saved</div>
-                  <div className="text-3xl font-extrabold text-[#18231C] mt-2">2+ hrs / day</div>
+                  <div className="text-3xl font-extrabold text-[#18231C] mt-2">To be measured</div>
                   <p className="text-[11px] text-gray-500 mt-1">Goal: replace manual WhatsApp logs (estimate to validate in pilot)</p>
                 </div>
               </div>
@@ -455,7 +455,7 @@ PRACTICE IMPACT ASSUMPTIONS (NOT FORECASTS):
                 <div className="bg-[#18231C] text-white rounded-2xl p-4 font-sans text-xs space-y-3 shadow-inner min-h-[180px] flex flex-col justify-between">
                   <div className="flex items-center justify-between pb-2 border-b border-white/10 text-[11px] text-gray-400">
                     <span>Careloop Bot for {clinicName}</span>
-                    <span className="text-[#52B788]">Online</span>
+                    <span className="text-[#52B788]">Simulated</span>
                   </div>
 
                   {simOutput ? (

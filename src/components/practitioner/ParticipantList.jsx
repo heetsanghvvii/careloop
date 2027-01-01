@@ -10,6 +10,7 @@ import {
   IconChevronRight
 } from '../Icons.jsx';
 import { CATEGORIES } from '../../data/programTemplates.js';
+import { getFollowUpReasons } from '../../data/followUpRule.js';
 
 export const ParticipantList = ({ 
   participants, 
@@ -21,7 +22,6 @@ export const ParticipantList = ({
   const [statusFilter, setStatusFilter] = useState('all');
   const [categoryFilter, setCategoryFilter] = useState('all');
 
-  const today = new Date().toISOString().split('T')[0];
 
   const filteredParticipants = participants.filter(p => {
     // Exclude archived unless explicitly needed
@@ -44,13 +44,7 @@ export const ParticipantList = ({
     if (statusFilter === 'active' && p.enrollmentStatus !== 'active') return false;
     if (statusFilter === 'completed' && p.enrollmentStatus !== 'completed') return false;
     if (statusFilter === 'needs_attention') {
-      const isLowRate = p.completionRate < 60;
-      let isInactive = false;
-      if (p.lastActivityDate) {
-        const daysDiff = Math.floor((new Date(today) - new Date(p.lastActivityDate)) / (1000 * 60 * 60 * 24));
-        if (daysDiff >= 3) isInactive = true;
-      }
-      return isLowRate || isInactive;
+      return getFollowUpReasons(p).length > 0;
     }
 
     return true;
@@ -104,7 +98,7 @@ export const ParticipantList = ({
         </div>
 
         {/* Status Filter */}
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
@@ -180,9 +174,7 @@ export const ParticipantList = ({
               </thead>
               <tbody className="divide-y divide-[#F0F2EF]">
                 {filteredParticipants.map((p) => {
-                  const daysSinceActivity = p.lastActivityDate ? Math.floor((new Date(today) - new Date(p.lastActivityDate)) / (1000 * 60 * 60 * 24)) : 0;
-                  // Do not flag brand-new (Day 1) clients with no chance to complete yet, and never flag completed enrollments.
-                  const isNeedsAttention = p.enrollmentStatus !== 'completed' && (p.currentDay || 1) > 1 && (p.completionRate < 60 || daysSinceActivity >= 3);
+                  const isNeedsAttention = getFollowUpReasons(p).length > 0;
 
                   return (
                     <tr 
