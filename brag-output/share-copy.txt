@@ -1,1 +1,0 @@
-CareLoop is a working prototype that helps dietitians, trainers and physiotherapists see which clients are slipping on their plan, so they can follow up. Sample data only. WhatsApp is simulated.
