@@ -4,7 +4,7 @@
 >
 > Product by [Heet Sanghvi](https://github.com/heetsanghvvii), Product Manager · **Status:** working prototype, not yet launched
 
-**[Try the live demo](https://heetsanghvvii.github.io/careloop/)** · **[Read the PRD](docs/PRD.md)**
+**[Try the live demo](https://heetsanghvvii.github.io/careloop/)** · **[Read the PRD](docs/PRD.md)** · **[Business plan](docs/Business_Plan.pdf)**
 
 ![CareLoop home page](screenshots/01_marketing_hero.png)
 
