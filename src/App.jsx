@@ -21,7 +21,6 @@ import { PricingSettings } from './components/practitioner/PricingSettings.jsx';
 import { WhatsAppLab } from './components/practitioner/WhatsAppLab.jsx';
 import { FollowUpScheduling } from './components/practitioner/FollowUpScheduling.jsx';
 import { ClinicQrModal } from './components/practitioner/ClinicQrModal.jsx';
-import { PitchDeck } from './components/deck/PitchDeck.jsx';
 import { DoctorSelfServeOnboarding } from './components/onboarding/DoctorSelfServeOnboarding.jsx';
 
 // Founder & Operator Experience
@@ -78,15 +77,6 @@ export default function App() {
   const [isFirebaseModalOpen, setIsFirebaseModalOpen] = useState(false);
   const [isAddParticipantModalOpen, setIsAddParticipantModalOpen] = useState(false);
   const [isProgramBuilderOpen, setIsProgramBuilderOpen] = useState(false);
-  const [isPitchDeckOpen, setIsPitchDeckOpen] = useState(() => {
-    try {
-      if (typeof window !== 'undefined') {
-        const params = new URLSearchParams(window.location.search);
-        return params.get('pitchdeck') === 'true' || params.get('deck') !== null;
-      }
-    } catch {}
-    return false;
-  });
   const [isClinicQrOpen, setIsClinicQrOpen] = useState(() => {
     try {
       if (typeof window !== 'undefined') {
@@ -138,7 +128,6 @@ export default function App() {
         window.careloop = {
           setView: setCurrentView,
           setTab: setActiveTab,
-          setPitchDeckOpen: setIsPitchDeckOpen,
           setClinicQrOpen: setIsClinicQrOpen,
           switchRole,
           signInAsDemoPractitioner,
@@ -290,19 +279,12 @@ export default function App() {
           onLaunchParticipant={handleLaunchDemoParticipant}
           onLaunchFounder={handleLaunchFounderMode}
           onOpenFirebaseModal={() => setIsFirebaseModalOpen(true)}
-          onOpenPitchDeck={() => setIsPitchDeckOpen(true)}
           onOpenOnboarding={() => setCurrentView('onboarding')}
         />
         <FirebaseSetupModal
           isOpen={isFirebaseModalOpen}
           onClose={() => setIsFirebaseModalOpen(false)}
         />
-        {isPitchDeckOpen && (
-          <PitchDeck
-            onClose={() => setIsPitchDeckOpen(false)}
-            onLaunchDemo={handleLaunchDemoPractitioner}
-          />
-        )}
       </>
     );
   }
@@ -327,12 +309,6 @@ export default function App() {
           onBackToWebsite={() => setCurrentView('website')}
           onSelectClinicWorkspace={handleSelectClinicWorkspace}
         />
-        {isPitchDeckOpen && (
-          <PitchDeck
-            onClose={() => setIsPitchDeckOpen(false)}
-            onLaunchDemo={handleLaunchDemoPractitioner}
-          />
-        )}
       </>
     );
   }
@@ -351,12 +327,6 @@ export default function App() {
           onRecordCompletion={handleRecordCompletion}
           onBackToPractitioner={() => setCurrentView('website')}
         />
-        {isPitchDeckOpen && (
-          <PitchDeck
-            onClose={() => setIsPitchDeckOpen(false)}
-            onLaunchDemo={handleLaunchDemoPractitioner}
-          />
-        )}
       </>
     );
   }
@@ -370,7 +340,6 @@ export default function App() {
         setActiveTab={setActiveTab}
         onOpenFirebaseModal={() => setIsFirebaseModalOpen(true)}
         onBackToWebsite={() => setCurrentView('website')}
-        onOpenPitchDeck={() => setIsPitchDeckOpen(true)}
         onOpenClinicQr={() => setIsClinicQrOpen(true)}
       />
 
@@ -535,12 +504,6 @@ export default function App() {
         workspace={store.workspace}
       />
 
-      {isPitchDeckOpen && (
-        <PitchDeck
-          onClose={() => setIsPitchDeckOpen(false)}
-          onLaunchDemo={handleLaunchDemoPractitioner}
-        />
-      )}
     </div>
   );
 }
