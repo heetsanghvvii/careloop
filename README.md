@@ -1,7 +1,26 @@
-# CARELOOP (MVP)
-> **Better follow-through. Measurable progress.**
+# CareLoop
 
-Careloop is a configurable health-program management SaaS platform built for coaches, personal trainers, dietitians, physiotherapists, wellness mentors, and clinical advisors to assign daily health actions, verify client follow-through, and intervene before drop-off occurs.
+> **Helps dietitians, trainers and physiotherapists see who is slipping on their plan, before they drop off.**
+>
+> Product by [Heet Sanghvi](https://github.com/heetsanghvvii), Product Manager · **Status:** working prototype, not yet launched
+
+**[Try the live demo](https://heetsanghvvii.github.io/careloop/)**
+
+![CareLoop home page](screenshots/01_marketing_hero.png)
+
+## The product thinking
+
+| | |
+|---|---|
+| **Problem** | Practitioners send plans over chat apps, then can't see who is following them until the client has already gone quiet. |
+| **User** | Dietitians, personal trainers and physiotherapists running programs for many clients at once. |
+| **Solution** | One loop: create a program, assign daily actions, track completion, review progress, follow up. |
+| **Key decision** | Flag a client automatically when adherence falls below 60% or they've been inactive for 3+ days, so follow-up goes where it matters. |
+| **Trade-off** | Missing data is never treated as failure. Skips are logged as normal life, so the tool supports people instead of guilting them. |
+| **Business model** | Plans priced by active clients: ₹499, ₹1,499 and ₹2,999 a month. These prices are hypotheses, still to be tested. |
+| **What's simulated** | The WhatsApp flow runs in a built-in simulator. It isn't connected to live WhatsApp yet. Demo data is synthetic. |
+
+The detailed feature list and setup are below.
 
 ---
 
@@ -108,18 +127,6 @@ A complete set of production-tested, multi-tenant Firestore Security Rules is in
 - **Database & Auth**:
   - Live Firebase Cloud Firestore & Google Identity Authentication support (`src/firebase/config.js`).
   - Unified Data Layer (`src/firebase/dataService.js`) with automatic fallback to persistent browser sandbox, enabling 100% offline functionality.
-
-### 9. Two-Way WhatsApp Bot Engine & Clinic QR Stand
-- **Native Click-to-WhatsApp Flow**: Generates instant `wa.me` links with structured check-in payloads (Zero App Store barrier).
-- **Node.js Webhook Engine (`server/whatsappBotEngine.js`)**: Real-time parser for incoming participant keywords (`DONE`, `SKIP`, `HELP`, `STATUS`) with automated reflection logging.
-- **Interactive WhatsApp Lab (`WhatsAppLab.jsx`)**: Live iPhone WhatsApp simulator inside practitioner dashboard for real-time demonstration.
-- **Printable Clinic Desk QR Stand (`ClinicQrModal.jsx`)**: Printable prescription desk card for doctor consultation desks.
-
-### 10. 3-in-1 Pitch Deck (`PitchDeck.jsx`)
-- **🏥 For Doctors & Dietitians**: Focus on patient adherence, zero-friction WhatsApp integration, and higher renewal rates.
-- **📈 For Seed Investors**: ₹1,800 Cr Indian wellness TAM, negative net churn unit economics (LTV/CAC 6.8x, ₹499–₹2,999/mo) — *all metrics are illustrative assumptions - not validated*. ₹0 initial infrastructure spend.
-- **🚀 For Potential Team**: Mission, 24-month roadmap, technical architecture, and culture.
-- Full institutional-grade document persisted in `CARELOOP_MASTER_BUSINESS_PLAN_AND_3_PITCH_DECKS.md`.
 
 ---
 
